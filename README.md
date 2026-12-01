@@ -8,8 +8,7 @@ I'm particularly interested in:
 - ⚙️ Backend engineering and API development
 - 🗄️ Databases, data structures, and efficient problem-solving
 - 🔍 Understanding system behavior and improving performance
-- 🌱 Open-source contributions and learning from real-world codebases
 
 **Currently:** Strengthening my computer science fundamentals, exploring deeper backend concepts, and becoming a better engineer one problem at a time.
 
-I believe good software comes from understanding the problem first, asking the right questions, and caring about the details.
+I believe good software starts with understanding the problem, asking the right questions, and caring about the details.
