@@ -12,3 +12,10 @@ I'm particularly interested in:
 **Currently:** Strengthening my computer science fundamentals, exploring deeper backend concepts, and becoming a better engineer one problem at a time.
 
 I believe good software starts with understanding the problem, asking the right questions, and caring about the details.
+
+---
+
+## 📫 Let's Connect
+
+- 📧 **Email:** [AyaRagabSaleh@outlook.com](mailto:AyaRagabSaleh@outlook.com)
+- 💼 **LinkedIn:** [Aya Ragab](https://www.linkedin.com/in/ayaragab/)
